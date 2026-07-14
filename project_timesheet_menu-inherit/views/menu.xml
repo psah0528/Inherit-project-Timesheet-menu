@@ -1,0 +1,12 @@
+<odoo>
+
+    <!-- Top Main Menu -->
+    <menuitem
+        id="menu_project_timesheet_root"
+        name="Timesheet"
+        parent="project.menu_main_pm"
+        sequence="100"
+        action="project.open_view_project_all"
+    />
+
+</odoo>
